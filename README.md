@@ -21,7 +21,7 @@ My developer portfolio
 
 ## 🧰 Tech Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=java,js,c,nodejs,express,mongodb,mysql,git,postman" />
+  <img src="https://skillicons.dev/icons?i=java,js,c,nodejs,express,postgresSql,sql,git,postman" />
 </p>
 
 ## 🚀 Projects
