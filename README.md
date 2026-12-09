@@ -1,4 +1,4 @@
-# sakku-codes-
+# sakku-codes
 My developer portfolio 
 <h1 align="center">Hi, I'm Saksham Garg 👋</h1>
 
