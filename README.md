@@ -27,7 +27,7 @@ My developer portfolio
 ## 🚀 Projects
 | Project | Description | Tech |
 |---|---|---|
-| [Task Manager](https://github.com/sakku-codes/REPO-NAME) | Create, update and track tasks via a REST API | Node.js, Express, MongoDB |
+| [Task Manager API](https://github.com/sakku-codes/task-manager-api) | Full-stack task manager with JWT authentication, protected task CRUD, search, filtering, sorting and task analytics | React, Node.js, Express, MongoDB |
 | [Expense Tracker](https://github.com/sakku-codes/REPO-NAME) | Track income and expenses with a transactions view | Node.js, Express, MongoDB |
 
 ## 🧩 DSA & LeetCode
