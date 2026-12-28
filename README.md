@@ -9,7 +9,7 @@ My developer portfolio
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sakshamgarg247/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://leetcode.com/u/sakshamgarg001/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
+  <a href="https://leetcode.com/u/sakshamgarg247/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
 </p>
 
 ## 👨‍💻 About me
@@ -30,8 +30,13 @@ My developer portfolio
 | [Task Manager](https://github.com/sakku-codes/REPO-NAME) | Create, update and track tasks via a REST API | Node.js, Express, MongoDB |
 | [Expense Tracker](https://github.com/sakku-codes/REPO-NAME) | Track income and expenses with a transactions view | Node.js, Express, MongoDB |
 
+## 🧩 DSA & LeetCode
+
+- [LeetCode profile](https://leetcode.com/u/sakshamgarg247/)
+- [LeetCode solutions repository](https://github.com/sakku-codes/LeetCode-Commits) — automatically synchronized submissions, primarily in Java.
+
 ## 📊 Stats
 <p>
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=sakku-codes&show_icons=true&theme=dark" />
-  <img height="160" src="https://leetcard.jacoblin.cool/sakshamgarg001?theme=dark&ext=heatmap" />
+  <img height="160" src="https://leetcard.jacoblin.cool/sakshamgarg247?theme=dark&ext=heatmap" />
 </p>
